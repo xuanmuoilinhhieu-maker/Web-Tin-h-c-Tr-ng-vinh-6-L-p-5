@@ -1,0 +1,6 @@
+{
+  "name": "Tin học Lớp 5 — Trường Tiểu học Vinh 6",
+  "description": "Trang web học tập tương tác, ôn tập trắc nghiệm và trưng bày sản phẩm Tin học lớp 5 dành cho học sinh Trường Tiểu học Vinh 6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
